@@ -21,3 +21,11 @@ before submission. AI use is disclosed per the contest rules.
 
 ## License
 MIT — see `LICENSE`.
+
+## Update (2026-12-26, Live2D-style rig)
+NPC cats and the player cat now use a layered canvas rig inspired by
+Live2D workflows: segmented swaying tail, ear twitches, blinking,
+breathing, head tilt, whiskers/blush, and a talking mouth. Talking to an
+NPC shows a large animated portrait (blink, gaze drift, ear twitch,
+lip-sync mouth). Implemented in vanilla canvas — no Live2D Cubism runtime
+or external assets, so the single-file offline build is unchanged.
